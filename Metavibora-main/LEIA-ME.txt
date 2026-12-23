@@ -1,0 +1,27 @@
+METAVIBORA - mod de Among Us (BepInEx IL2CPP)
+
+O QUE FAZ
+- Quando voce (dono da sala) cai de impostor, vira a METAVIBORA.
+- Ganha o botao de metamorfose (virar outro jogador).
+- Cada pessoa que voce mata morre de acido: o corpo fica verde, derrete e some,
+  e o corpo derretido nao pode ser reportado.
+- So funciona se voce for o DONO DA SALA.
+
+COMO TRANSFORMAR EM DLL PELO GITHUB (nao precisa instalar nada no PC)
+1) Extraia este zip no PC (clique direito > Extrair tudo).
+2) Entre em github.com, crie uma conta (se nao tiver) e clique em "New repository".
+   De o nome "Metavibora" e clique em "Create repository".
+3) Clique em "uploading an existing file" e ARRASTE TUDO que saiu do zip:
+   a pasta ".github", a pasta "src", "Metavibora.csproj", "NuGet.config" e "LEIA-ME.txt".
+   Clique em "Commit changes".
+4) Va na aba "Actions". A compilacao comeca sozinha (bolinha amarela).
+   Quando ficar com o check verde, clique nela.
+5) La embaixo, em "Artifacts", baixe "Metavibora-DLL" (e o unico download).
+6) Extraia e copie o Metavibora.dll para:  Among Us\BepInEx\plugins\
+   (a mesma pasta onde ficam os outros mods).
+7) Abra o jogo, crie sala como DONO e jogue.
+
+SE DER ERRO VERMELHO NO GITHUB
+- Abra a execucao que falhou, copie o texto do erro e mande para mim.
+- Se o jogo for de uma versao antiga, abra Metavibora.csproj e troque
+  <AmongUsVersion>*</AmongUsVersion> pela versao do seu jogo (ex.: 2025.9.9).
