@@ -1,0 +1,24 @@
+name: Compilar Metavibora
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Compilar
+        run: dotnet build Metavibora.csproj -c Release
+
+      - name: Guardar o DLL
+        uses: actions/upload-artifact@v4
+        with:
+          name: Metavibora-DLL
+          path: bin/Release/net6.0/Metavibora.dll
